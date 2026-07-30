@@ -1,4 +1,4 @@
-lass Greeter:
+class Greeter:
     def say_hello(self, name):
         return f"Hello, {name}!"
 
